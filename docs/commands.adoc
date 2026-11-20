@@ -231,6 +231,13 @@ include::aerospace-reload-config.adoc[tags=synopsis]
 include::aerospace-reload-config.adoc[tags=purpose]
 include::aerospace-reload-config.adoc[tags=body]
 
+== rename-workspace
+----
+include::aerospace-rename-workspace.adoc[tags=synopsis]
+----
+include::aerospace-rename-workspace.adoc[tags=purpose]
+include::aerospace-rename-workspace.adoc[tags=body]
+
 == resize
 ----
 include::aerospace-resize.adoc[tags=synopsis]

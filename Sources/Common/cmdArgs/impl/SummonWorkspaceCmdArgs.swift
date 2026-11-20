@@ -17,6 +17,6 @@ public struct SummonWorkspaceCmdArgs: CmdArgs {
     public var failIfNoop: Bool = false
 }
 
-private func parseWorkspaceName(i: PosArgParserInput) -> ParsedCliArgs<WorkspaceName> {
+func parseWorkspaceName(i: PosArgParserInput) -> ParsedCliArgs<WorkspaceName> {
     .init(WorkspaceName.parse(i.arg), advanceBy: 1)
 }

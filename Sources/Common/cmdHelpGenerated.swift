@@ -137,6 +137,9 @@ let move_help_generated = """
 let reload_config_help_generated = """
     USAGE: reload-config [-h|--help] [--no-gui] [--dry-run] [--warnings-as-errors]
     """
+let rename_workspace_help_generated = """
+    USAGE: rename-workspace [-h|--help] [--workspace <workspace>] [--] <new-name>
+    """
 let resize_help_generated = """
     USAGE: resize [-h|--help] [--window-id <window-id>] (smart|smart-opposite|width|height) [+|-]<number>
     """

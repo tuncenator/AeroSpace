@@ -1,0 +1,47 @@
+= aerospace-rename-workspace(1)
+include::util/man-attributes.adoc[]
+:manname: aerospace-rename-workspace
+// tag::purpose[]
+:manpurpose: Rename the focused workspace
+// end::purpose[]
+
+// =========================================================== Synopsis
+== Synopsis
+[verse]
+// tag::synopsis[]
+aerospace rename-workspace [-h|--help] [--workspace <workspace>] [--] <new-name>
+
+// end::synopsis[]
+
+// =========================================================== Description
+== Description
+
+// tag::body[]
+{manpurpose}
+
+The windows keep their layout, and the workspace keeps its monitor and its visibility.
+If the workspace was focused, it stays focused.
+
+It's not possible to rename a workspace to the name of a workspace that has windows or that is visible.
+
+The config keeps referring to the workspaces by their names.
+E.g. if workspace `1` is renamed to `web`, `workspace 1` binding focuses a new empty workspace `1`.
+`persistent-workspaces` and `workspace-to-monitor-force-assignment` follow the names as well.
+
+// =========================================================== Options
+include::./util/conditional-options-header.adoc[]
+
+-h, --help:: Print help
+
+--workspace <workspace>::
+include::./util/workspace-flag-desc.adoc[]
+
+// =========================================================== Arguments
+include::./util/conditional-arguments-header.adoc[]
+
+<new-name>:: The new name of the workspace.
+
+// end::body[]
+
+// =========================================================== Footer
+include::util/man-footer.adoc[]
